@@ -13,8 +13,5 @@
 ## Dependencies
 [Insert any dependencies or prerequisites needed to start working on this story.]
 
-## Notes
+## Notes/Additional Info
 [Insert any additional notes, considerations, or context related to this story.]
-
-## Additional Information
-[Include any other relevant information, links, or resources related to this story.]
