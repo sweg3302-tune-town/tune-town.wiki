@@ -18,6 +18,8 @@ Back in your terminal or command prompt, use the `git clone` command followed by
    ```bash
    git clone https://github.com/sweg3302-tune-town/tune-town.git
    ```
+
+Once you clone it, go to VSCode and open the repository folder.
 ___
 2. Set up a Spotify Developer Account
 
