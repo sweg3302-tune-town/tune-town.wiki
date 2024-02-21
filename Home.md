@@ -17,3 +17,13 @@
 `CLIENT_ID = "your id"`
 
 `CLIENT_SECRET = "your secret"`
+
+
+2. Clone the repository\n
+1. Open your terminal or command prompt.\n
+2. Navigate to the directory where you want to clone the repository using the `cd` command.\n
+3. Go to the GitHub page of the repository you want to clone.\n
+4. Click on the green "Code" button and copy the repository's URL.\n
+5. Back in your terminal or command prompt, use the `git clone` command followed by the repository's URL. For example:\n
+   ```bash
+   git clone https://github.com/username/repository.git
