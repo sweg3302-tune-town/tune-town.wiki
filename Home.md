@@ -26,7 +26,9 @@ ___
 
 > Login with Spotify/Set up an account
 
-> Start a project, this will give you a "client id" and a "client secret"
+> Start a project, set the "Redirect URI" to the URL below. This will also give you a "client id" and a "client secret"
+
+`http://127.0.0.1:5000/callback`
 
 > in the folder that you have the repo, create a file named ".env"
 
