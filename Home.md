@@ -17,8 +17,7 @@
 `CLIENT_ID = "your id"`
 
 `CLIENT_SECRET = "your secret"`
-
-
+___
 2. Clone the repository
 
 Open your terminal or command prompt.
