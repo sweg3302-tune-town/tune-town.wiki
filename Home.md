@@ -35,3 +35,11 @@ ___
 `CLIENT_ID = "your id"`
 
 `CLIENT_SECRET = "your secret"`
+___
+3. Navigating Github
+Tabs at the top:
+* Code - this is where all the code is
+* Issues - these are all of the "tasks" or "todo items" for the project
+* Pull Requests - when you are ready to publish you contributions, this is where it will be
+* Projects - all the "issues" are a part of our "Project" this is the place to view the progress of all the issues
+* Wiki - where you are, come here for help/documentation
