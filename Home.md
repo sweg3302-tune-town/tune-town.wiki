@@ -4,6 +4,10 @@
 
 1. Clone the repository
 
+First, install git using the link below (Windows)
+
+https://git-scm.com/download/win
+
 Open your terminal or command prompt.
 
 Navigate to the directory where you want to clone the repository using the `cd` command. For example:
