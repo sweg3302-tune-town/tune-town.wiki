@@ -1,7 +1,24 @@
 #Welcome to the TuneTown wiki!
 
 ## Here's how to get started
-1. Set up a Spotify Developer Account
+
+1. Clone the repository
+
+Open your terminal or command prompt.
+
+Navigate to the directory where you want to clone the repository using the `cd` command. For example:
+
+   ```bash
+   cd Documents/
+   cd GitRepositories
+   ```
+
+Back in your terminal or command prompt, use the `git clone` command followed by the repository's URL. For example:
+
+   ```bash
+   git clone https://github.com/sweg3302-tune-town/tune-town.git
+___
+2. Set up a Spotify Developer Account
 
 *Do this only if you want to start pulling info from the API, the backend won't work without it*
 > Go to https://developer.spotify.com/
@@ -17,19 +34,3 @@
 `CLIENT_ID = "your id"`
 
 `CLIENT_SECRET = "your secret"`
-___
-2. Clone the repository
-
-Open your terminal or command prompt.
-
-Navigate to the directory where you want to clone the repository using the `cd` command. For example:
-
-   ```bash
-   cd Documents/
-   cd GitRepositories
-   ```
-
-Back in your terminal or command prompt, use the `git clone` command followed by the repository's URL. For example:
-
-   ```bash
-   git clone https://github.com/sweg3302-tune-town/tune-town.git
