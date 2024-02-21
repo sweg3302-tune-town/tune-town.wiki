@@ -24,9 +24,9 @@ Open your terminal or command prompt.
 
 Navigate to the directory where you want to clone the repository using the `cd` command. For example:
 
-```bash
-cd Documents/
-cd GitRepositories
+   ```bash
+   cd Documents/
+   cd GitRepositories
 
 Back in your terminal or command prompt, use the `git clone` command followed by the repository's URL. For example:
 
