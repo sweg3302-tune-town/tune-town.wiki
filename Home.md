@@ -19,11 +19,17 @@
 `CLIENT_SECRET = "your secret"`
 
 
-2. Clone the repository\n
-Open your terminal or command prompt.\n
-Navigate to the directory where you want to clone the repository using the `cd` command.\n
-Go to the GitHub page of the repository you want to clone.\n
-Click on the green "Code" button and copy the repository's URL.\n
-Back in your terminal or command prompt, use the `git clone` command followed by the repository's URL. For example:\n
+2. Clone the repository
+
+Open your terminal or command prompt.
+
+Navigate to the directory where you want to clone the repository using the `cd` command.
+
+Go to the GitHub page of the repository you want to clone.
+
+Click on the green "Code" button and copy the repository's URL.
+
+Back in your terminal or command prompt, use the `git clone` command followed by the repository's URL. For example:
+
    ```bash
    git clone https://github.com/sweg3302-tune-town/tune-town.git
