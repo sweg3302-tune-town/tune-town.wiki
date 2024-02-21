@@ -10,10 +10,12 @@ https://git-scm.com/download/win
 
 Open your terminal or command prompt.
 
-Navigate to the directory where you want to clone the repository using the `cd` command. For example:
+Navigate to the directory where you want to clone the repository using the `cd` command. 
+
+For example, if you were to put it in a folder called GitRepositories inside of Documents:
 
    ```bash
-   cd Documents/
+   cd Documents
    cd GitRepositories
    ```
 
