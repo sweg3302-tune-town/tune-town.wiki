@@ -51,3 +51,11 @@ Tabs at the top:
 * Pull Requests - when you are ready to publish you contributions, this is where it will be
 * Projects - all the "issues" are a part of our "Project" this is the place to view the progress of all the issues
 * Wiki - where you are, come here for help/documentation
+___
+4. Install Dependencies
+Once you successfully have the repo cloned, you have to install the necessary python packages.
+In the VSCode Terminal type:
+
+`pip install '
+
+`pip install -r requirements.txt`
