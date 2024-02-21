@@ -15,4 +15,5 @@
 > This file will be two lines long and look like this:
 
 `CLIENT_ID = "your id"`
+
 `CLIENT_SECRET = "your secret"`
