@@ -45,6 +45,7 @@ ___
 `CLIENT_SECRET = "your secret"`
 ___
 3. Navigating Github
+
 Tabs at the top:
 * Code - this is where all the code is
 * Issues - these are all of the "tasks" or "todo items" for the project
@@ -53,9 +54,10 @@ Tabs at the top:
 * Wiki - where you are, come here for help/documentation
 ___
 4. Install Dependencies
+
 Once you successfully have the repo cloned, you have to install the necessary python packages.
 In the VSCode Terminal type:
 
-`pip install '
+`pip3 install pipreqs`
 
 `pip install -r requirements.txt`
