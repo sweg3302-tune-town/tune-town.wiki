@@ -58,6 +58,6 @@ ___
 Once you successfully have the repo cloned, you have to install the necessary python packages.
 In the VSCode Terminal type:
 
-`pip3 install pipreqs`
+`pip3 install pipreqs`   (you might not actually need this, won't hurt)
 
 `pip install -r requirements.txt`
