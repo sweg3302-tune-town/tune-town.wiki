@@ -1,5 +1,3 @@
-## Here's how to get started
-
 1. Clone the repository
 
 First, install git using the link below (Windows)
